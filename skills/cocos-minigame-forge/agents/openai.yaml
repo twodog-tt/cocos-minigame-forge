@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cocos MiniGame Forge"
+  short_description: "Build Cocos Creator 2D mini games for WeChat and Douyin"
+  default_prompt: "Use Cocos MiniGame Forge to build or update a Cocos Creator 2D mini game for WeChat and Douyin."

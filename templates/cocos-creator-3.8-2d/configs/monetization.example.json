@@ -1,0 +1,17 @@
+{
+  "mode": "rewarded-video-only",
+  "rewardedVideo": {
+    "placements": [
+      {
+        "id": "extra_attempts",
+        "reward": "add_attempts:3",
+        "enabled": true
+      },
+      {
+        "id": "hint",
+        "reward": "show_hint:1",
+        "enabled": true
+      }
+    ]
+  }
+}

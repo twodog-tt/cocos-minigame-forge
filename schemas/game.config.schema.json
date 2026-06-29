@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opc.local/schemas/game.config.schema.json",
+  "title": "Cocos MiniGame Forge Game Config",
+  "type": "object",
+  "required": ["title", "slug", "orientation", "platforms", "cocos"],
+  "properties": {
+    "title": { "type": "string" },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "orientation": { "enum": ["portrait", "landscape"] },
+    "platforms": {
+      "type": "array",
+      "items": { "enum": ["web-dev", "wechat", "douyin"] },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "cocos": {
+      "type": "object",
+      "required": ["version", "dimension"],
+      "properties": {
+        "version": { "type": "string" },
+        "dimension": { "enum": ["2d"] }
+      }
+    }
+  }
+}

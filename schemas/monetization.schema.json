@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://opc.local/schemas/monetization.schema.json",
+  "title": "Cocos MiniGame Forge Monetization Config",
+  "type": "object",
+  "required": ["mode", "rewardedVideo"],
+  "properties": {
+    "mode": { "const": "rewarded-video-only" },
+    "rewardedVideo": {
+      "type": "object",
+      "required": ["placements"],
+      "properties": {
+        "placements": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["id", "reward", "enabled"],
+            "properties": {
+              "id": { "type": "string" },
+              "reward": { "type": "string" },
+              "enabled": { "type": "boolean" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

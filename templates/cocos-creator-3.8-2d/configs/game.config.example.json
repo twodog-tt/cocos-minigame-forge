@@ -1,0 +1,10 @@
+{
+  "title": "Example Mini Game",
+  "slug": "example-mini-game",
+  "orientation": "portrait",
+  "platforms": ["web-dev", "wechat", "douyin"],
+  "cocos": {
+    "version": "3.8.x",
+    "dimension": "2d"
+  }
+}
